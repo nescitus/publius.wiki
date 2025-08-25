@@ -1,3 +1,3 @@
-Publius wiki is meant as documentation and explanation of design decisions.
+[[Publius]] wiki is meant as documentation and explanation of design decisions. You can read about:
 
-[[Color]]
+[[Data types]]
